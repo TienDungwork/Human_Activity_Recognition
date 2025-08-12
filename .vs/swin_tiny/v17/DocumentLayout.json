@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\swin_tiny\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6B3C294C-750D-4136-B105-7D8DCAB13E79}|swin_tiny.pyproj|E:\\swin_tiny\\swin_tiny.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{6B3C294C-750D-4136-B105-7D8DCAB13E79}|swin_tiny.pyproj|solutionrelative:swin_tiny.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "swin_tiny.py",
+              "DocumentMoniker": "E:\\swin_tiny\\swin_tiny.py",
+              "RelativeDocumentMoniker": "swin_tiny.py",
+              "ToolTip": "E:\\swin_tiny\\swin_tiny.py",
+              "RelativeToolTip": "swin_tiny.py",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAswHcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-04-17T10:06:28.51Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
